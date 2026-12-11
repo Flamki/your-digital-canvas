@@ -813,3 +813,10 @@ body.quick-portfolio-scroll::-webkit-scrollbar-thumb:hover {
     filter: saturate(1.35) brightness(1.05);
   }
 }
+
+/* Keep the Obseri widget off phones, where it covers the chat Send button. */
+@media (max-width: 640px) {
+  [id^="obseri-soul-"] {
+    display: none !important;
+  }
+}

@@ -4,6 +4,8 @@ import { useEffect } from "react";
 export function ObseriWidget() {
   useEffect(() => {
     if (document.getElementById("flamki-obseri-widget")) return;
+    // Hidden on phones: the launcher covers the chat Send button on small screens.
+    if (window.matchMedia("(max-width: 640px)").matches) return;
 
     const script = document.createElement("script");
     script.id = "flamki-obseri-widget";
