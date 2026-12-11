@@ -1,6 +1,6 @@
 # Flamki
 
-> Portfolio of Ayush Singh, a full-stack developer and systems engineer shipping production products, open-source systems work, and blockchain security research.
+> Portfolio of Ayush Singh, an AI agent and systems engineer building multi-agent workflows, grounded AI products, and coding-agent evaluation infrastructure.
 
 Canonical URL: https://flamki.com/
 
@@ -8,14 +8,16 @@ Canonical URL: https://flamki.com/
 
 - Name: Ayush Singh
 - Brand/site: Flamki
-- Role: Full-Stack Developer and Systems Engineer
-- Focus: production full-stack products, multi-agent AI platforms, open-source systems work, and blockchain security.
+- Role: AI Agent Engineer | Agent Evaluation | Systems Engineering
+- Focus: coding-agent benchmarks and evaluation, multi-agent systems on AWS Bedrock, grounded AI products, open-source systems work, and blockchain security research.
 
 ## Important Pages
 
 - Home and interactive portfolio: https://flamki.com/
+- Quick portfolio: https://flamki.com/quick-portfolio
+- Resume: https://flamki.com/resume
 - Sitemap: https://flamki.com/sitemap.xml
 
 ## Summary
 
-Flamki is the personal portfolio of Ayush Singh. The site presents Ayush as a full-stack developer, systems engineer, open-source contributor, and security researcher, with an interactive chat portfolio for exploring his experience, projects, skills, and contact options.
+Flamki is the personal portfolio of Ayush Singh. It covers his AI coding-agent evaluation work at Shipd / DataCurve, his Junior SWE contract at Mercor, Obseri (a website-grounded voice and chat AI agent he founded), 60+ merged open-source pull requests across Swift, Rust, Jenkins, Screenpipe, and Python, and his 3rd place finish in the TON Blockchain Consensus Challenge, with an interactive chat portfolio for exploring it.

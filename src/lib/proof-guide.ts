@@ -7,13 +7,6 @@ export type GuidedProof = {
 
 const GUIDED_PROOFS: Array<GuidedProof & { signals: string[] }> = [
   {
-    id: "getsolodesk",
-    title: "GetSoloDesk",
-    category: "Product engineering",
-    summary: "A solo-built AI product taken from concept to paying users.",
-    signals: ["getsolodesk", "freelancer crm", "paying users", "solo-built product"],
-  },
-  {
     id: "brandpilot",
     title: "BrandPilot",
     category: "Agentic AI",
@@ -130,7 +123,7 @@ const GUIDED_PROOFS: Array<GuidedProof & { signals: string[] }> = [
 const BROAD_INTENTS: Array<{ signals: string[]; proofId: string }> = [
   {
     signals: ["strongest work", "strongest proof", "best project", "production product"],
-    proofId: "getsolodesk",
+    proofId: "brandpilot",
   },
   {
     signals: ["open source work", "open-source work", "merged contribution", "upstream work"],

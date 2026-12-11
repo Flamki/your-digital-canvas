@@ -11,7 +11,7 @@ export const Route = createFileRoute("/resume")({
       {
         name: "description",
         content:
-          "Preview and download the resume of Ayush Singh, full-stack developer and systems engineer.",
+          "Preview and download the resume of Ayush Singh, AI agent engineer and systems engineer.",
       },
     ],
   }),

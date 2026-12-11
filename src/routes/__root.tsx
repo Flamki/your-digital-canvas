@@ -78,16 +78,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Ayush Singh - Full-Stack Developer & Systems Engineer" },
+      { title: "Ayush Singh - AI Agent Engineer | Agent Evaluation & Systems Engineering" },
       {
         name: "description",
         content:
-          "Flamki is the portfolio of Ayush Singh, a full-stack developer and systems engineer shipping production products, open-source systems work, and blockchain security research.",
+          "Flamki is the portfolio of Ayush Singh, an AI agent and systems engineer building multi-agent workflows, grounded AI products, and coding-agent evaluation infrastructure.",
       },
       {
         name: "keywords",
         content:
-          "Ayush Singh, Flamki, full-stack developer, systems engineer, open source contributor, security researcher, React, TypeScript, Rust, portfolio",
+          "Ayush Singh, Flamki, AI agent engineer, agent evaluation, multi-agent systems, systems engineer, open source contributor, security researcher, portfolio",
       },
       { name: "author", content: "Ayush Singh" },
       { name: "application-name", content: "Flamki" },

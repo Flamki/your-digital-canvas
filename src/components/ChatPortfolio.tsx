@@ -1171,10 +1171,6 @@ function getCanonicalProjectHref(label: string, href: string) {
       : "https://github.com/Flamki/social-sherpa";
   }
 
-  if (key.includes("getsolodesk")) {
-    return "https://getsolodesk.com/";
-  }
-
   if (key.includes("brandpilot")) {
     return href.includes("github.com")
       ? "https://github.com/Flamki/brandpilot"

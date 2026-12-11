@@ -25,9 +25,9 @@ const LazySplashCursor = lazy(() => import("@/components/SplashCursor"));
 
 const SITE_URL = "https://flamki.com";
 const OG_IMAGE_URL = `${SITE_URL}/og-image-v3.png`;
-const SITE_TITLE = "Ayush Singh - Full-Stack Developer & Systems Engineer";
+const SITE_TITLE = "Ayush Singh - AI Agent Engineer | Agent Evaluation & Systems Engineering";
 const SITE_DESCRIPTION =
-  "Portfolio of Ayush Singh, a full-stack developer and systems engineer shipping production products, open-source systems work, and blockchain security research.";
+  "Portfolio of Ayush Singh, an AI agent and systems engineer building multi-agent workflows, grounded AI products, and coding-agent evaluation infrastructure, with 60+ merged open-source PRs and a 3rd place finish in the TON Blockchain Consensus Challenge.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -40,7 +40,7 @@ export const Route = createFileRoute("/")({
       {
         name: "keywords",
         content:
-          "Ayush Singh, Flamki, full-stack developer, systems engineer, open source, security researcher, React, TypeScript, Rust, portfolio",
+          "Ayush Singh, Flamki, AI agent engineer, agent evaluation, coding-agent benchmarks, multi-agent systems, AWS Bedrock, systems engineer, open source, security researcher, portfolio",
       },
       { name: "author", content: "Ayush Singh" },
       { name: "robots", content: "index, follow, max-image-preview:large" },
@@ -56,13 +56,13 @@ export const Route = createFileRoute("/")({
       { property: "og:image:secure_url", content: OG_IMAGE_URL },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
-      { property: "og:image:alt", content: "Ayush Singh - Full-Stack Developer" },
+      { property: "og:image:alt", content: "Ayush Singh - AI Agent Engineer" },
       { property: "og:locale", content: "en_US" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: SITE_TITLE },
       { name: "twitter:description", content: SITE_DESCRIPTION },
       { name: "twitter:image", content: OG_IMAGE_URL },
-      { name: "twitter:image:alt", content: "Ayush Singh - Full-Stack Developer" },
+      { name: "twitter:image:alt", content: "Ayush Singh - AI Agent Engineer" },
     ],
     links: [{ rel: "canonical", href: SITE_URL }],
     scripts: [
@@ -77,10 +77,12 @@ export const Route = createFileRoute("/")({
               name: "Ayush Singh",
               url: SITE_URL,
               image: OG_IMAGE_URL,
-              jobTitle: "Full-Stack Developer and Systems Engineer",
+              jobTitle: "AI Agent Engineer",
               description: SITE_DESCRIPTION,
               knowsAbout: [
-                "Full Stack Development",
+                "AI Agents",
+                "Agent Evaluation",
+                "Multi-Agent Systems",
                 "Systems Engineering",
                 "React",
                 "TypeScript",
@@ -116,8 +118,8 @@ const QUICK_ACTIONS = [
 ] as const;
 
 const ROTATING_ROLES = [
-  "Full-Stack Developer",
-  "Full-Stack AI Engineer",
+  "AI Agent Engineer",
+  "Agent Evaluation",
   "Systems Engineer",
   "Open Source Contributor",
   "Security Researcher",

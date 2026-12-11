@@ -88,7 +88,7 @@ const CATEGORY_META: Record<
   },
   security: {
     label: "Security",
-    description: "Findings confirmed by judges",
+    description: "3rd place, TON Blockchain Consensus Challenge",
     icon: ShieldAlert,
     accent: "#ea580c",
   },
@@ -107,6 +107,43 @@ const CATEGORY_META: Record<
 };
 
 const EXPERIENCES: Experience[] = [
+  {
+    id: "shipd-datacurve",
+    role: "AI Coding Agent Evaluation Contributor",
+    company: "Shipd / DataCurve",
+    period: "Jul 2026 - Present",
+    location: "Agent evaluation",
+    bullets: [
+      "Design challenging software-engineering benchmarks for frontier coding agents against production-grade open-source repositories, with self-contained task specs, deterministic hidden tests, reference solutions, and reproducible offline Docker environments.",
+      "Evaluate agent rollouts to separate genuine reasoning or implementation failures from ambiguous prompts, unfair tests, flaky environments, and permissive evaluation, then tune task difficulty and coverage from observed agent behavior.",
+      "Build regression-aware evaluation harnesses with base/new test modes and JUnit output, hardened against partial or false-positive solutions.",
+    ],
+    tech: ["Agent Evaluation", "Benchmark Design", "Docker", "Python", "JUnit"],
+  },
+  {
+    id: "mercor",
+    role: "Junior SWE (Contract)",
+    company: "Mercor",
+    period: "Oct 2026 - Nov 2026",
+    location: "Remote",
+    bullets: [
+      "Reviewed AI-written code changes in open-source repositories for a leading AI lab's code-data project, judging correctness and how well each change fit the codebase.",
+      "Invited as one of a small group of maintainers and core contributors selected on the strength of open-source contributions.",
+    ],
+    tech: ["Code Review", "AI-Written Code", "Open Source"],
+  },
+  {
+    id: "obseri",
+    role: "Founder / Engineer",
+    company: "Obseri",
+    period: "obseri.com",
+    location: "Voice & chat AI agent",
+    bullets: [
+      "Built a website-grounded voice and chat AI agent for product questions, customer support, lead qualification, and guided interactions using an organization's own knowledge.",
+      "Designed the product around grounded, controllable agent behavior, with retrieval-oriented knowledge workflows and human control over production knowledge and agent behavior.",
+    ],
+    tech: ["AI Agents", "Retrieval", "Voice", "Human-in-the-Loop"],
+  },
   {
     id: "idms-infotech",
     role: "Full-Stack Developer & Product Engineer",
@@ -134,21 +171,6 @@ const EXPERIENCES: Experience[] = [
 ];
 
 const PROOFS: Proof[] = [
-  {
-    id: "getsolodesk",
-    number: "01",
-    title: "GetSoloDesk",
-    category: "products",
-    eyebrow: "Solo-built · Live product",
-    summary:
-      "An AI-powered operating system for freelancers, built from the first product decision through to paying users.",
-    impact:
-      "Generates personalized proposals from job descriptions and combines a visual pipeline, revenue analytics, and automated follow-up reminders across Upwork, Fiverr, and direct clients.",
-    evidence:
-      "Solo-built the frontend, backend, and AI layer; implemented secure Razorpay Starter/Pro billing with webhook-driven activation; launched on Product Hunt with active early-access users.",
-    tech: ["Next.js", "Node.js", "PostgreSQL", "AI", "Razorpay"],
-    links: [{ label: "Open live product", href: "https://getsolodesk.com/" }],
-  },
   {
     id: "brandpilot",
     number: "02",
@@ -290,7 +312,7 @@ const PROOFS: Proof[] = [
     number: "10",
     title: "TON Memory DoS",
     category: "security",
-    eyebrow: "Confirmed · March 26, 2026",
+    eyebrow: "3rd place contest · Confirmed March 26, 2026",
     summary:
       "A forged future-round message could pin candidate lifetime through duplicate replay and drive unbounded memory growth.",
     impact: "Contest judges officially confirmed the consensus-layer denial-of-service finding.",
@@ -303,7 +325,7 @@ const PROOFS: Proof[] = [
     number: "11",
     title: "TON Amplification DoS",
     category: "security",
-    eyebrow: "Confirmed · March 27, 2026",
+    eyebrow: "3rd place contest · Confirmed March 27, 2026",
     summary:
       "A Byzantine validator could exploit downloadCandidate RPC to force redundant downloads each round.",
     impact: "Contest judges officially confirmed the response-amplification finding.",
@@ -486,18 +508,20 @@ function ProofLibraryPage() {
           </div>
 
           <p className="mt-6 text-xl font-medium leading-8 text-foreground/72">
-            Full-stack and systems engineer shipping production ERP systems, multi-agent AI
-            platforms, open-source systems work, and blockchain security research.
+            AI agent and systems engineer building multi-agent workflows, grounded AI products,
+            and evaluation infrastructure for frontier coding agents.
           </p>
           <p className="mt-3 max-w-2xl text-sm leading-7 text-muted-foreground md:text-[15px]">
-            60+ merged pull requests across Swift, Rust, Jenkins, Screenpipe, and Python, plus two
-            confirmed TON consensus-layer denial-of-service findings.
+            60+ merged pull requests across Swift, Rust, Jenkins, Screenpipe, and Python, plus a
+            3rd place finish in the TON Blockchain Consensus Challenge.
           </p>
 
           <div className="mt-7 border-l-2 border-violet-400/45 pl-4">
-            <p className="text-sm font-bold text-foreground">3× hackathon winner</p>
+            <p className="text-sm font-bold text-foreground">
+              3rd place · TON Blockchain Consensus Challenge
+            </p>
             <p className="mt-1 text-xs leading-6 text-muted-foreground">
-              Mini chess engine under 1 MB · Telegram bug bounty · Agentic hackathon by a YC company
+              $2,000 in bug bounties for two confirmed consensus-layer DoS findings, from 20+ reports
             </p>
           </div>
 
@@ -556,8 +580,7 @@ function CategoryTabs({
       id: category,
       label: CATEGORY_META[category].label,
       count:
-        PROOFS.filter((proof) => proof.category === category).length +
-        (category === "products" ? EXPERIENCES.length : 0),
+        PROOFS.filter((proof) => proof.category === category).length,
     })),
   ];
 
@@ -599,7 +622,7 @@ function ExperienceSection() {
         <div>
           <h2 className="text-2xl font-bold tracking-[-0.02em]">Experience</h2>
           <p className="mt-1 text-xs text-muted-foreground">
-            Production ownership and end-to-end client delivery
+            Agent evaluation, AI products, and production ownership
           </p>
         </div>
         <span className="font-mono text-[10px] font-bold text-muted-foreground">
