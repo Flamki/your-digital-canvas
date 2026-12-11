@@ -44,11 +44,14 @@ const CHAT_SUGGESTIONS = [
   { label: "Contact", icon: UserSearch, prompt: "How can I contact you?" },
 ] as const;
 
+// Voice (read-aloud replies and mic input) is switched off for now; set to true to bring it back.
+const VOICE_FEATURES_ENABLED: boolean = false;
+
 export function ChatPortfolio({ initialPrompt }: { initialPrompt?: string }) {
   const [input, setInput] = useState("");
   const [inputFocused, setInputFocused] = useState(false);
   const [shineKey, setShineKey] = useState(0);
-  const [voiceEnabled, setVoiceEnabled] = useState(true);
+  const [voiceEnabled, setVoiceEnabled] = useState(VOICE_FEATURES_ENABLED);
   const [speechSupported, setSpeechSupported] = useState(false);
   const [audioPlaybackSupported, setAudioPlaybackSupported] = useState(false);
   const [isListening, setIsListening] = useState(false);
@@ -571,58 +574,62 @@ export function ChatPortfolio({ initialPrompt }: { initialPrompt?: string }) {
               placeholder="Ask me anything..."
               className="max-h-[200px] min-h-[36px] min-w-0 flex-1 resize-none bg-transparent py-2 text-[15px] text-foreground placeholder:text-muted-foreground focus:outline-none"
             />
-            <button
-              type="button"
-              onClick={toggleVoice}
-              disabled={!audioPlaybackSupported}
-              className="glass-button shrink-0 text-foreground disabled:pointer-events-none disabled:opacity-35"
-              aria-label={voiceEnabled ? "Turn neural voice off" : "Turn neural voice on"}
-              title={voiceEnabled ? "Neural voice on" : "Neural voice off"}
-            >
-              <GlassSurface
-                width={38}
-                height={38}
-                borderRadius={999}
-                backgroundOpacity={0.08}
-                saturation={1.6}
-                distortionScale={-42}
-                redOffset={0}
-                greenOffset={0}
-                blueOffset={0}
-                className={
-                  isSpeaking
-                    ? "chat-voice-surface is-speaking"
-                    : voiceEnabled
-                      ? "chat-voice-surface is-active"
-                      : "chat-voice-surface"
-                }
-              >
-                {voiceEnabled ? <Volume2 className="h-4 w-4" /> : <VolumeX className="h-4 w-4" />}
-              </GlassSurface>
-            </button>
-            <button
-              type="button"
-              onClick={toggleListening}
-              disabled={!speechSupported || isLoading}
-              className="glass-button shrink-0 text-foreground disabled:pointer-events-none disabled:opacity-35"
-              aria-label={isListening ? "Send spoken message" : "Talk to Ayush AI"}
-              title={speechSupported ? "Talk" : "Voice input is not supported in this browser"}
-            >
-              <GlassSurface
-                width={38}
-                height={38}
-                borderRadius={999}
-                backgroundOpacity={0.08}
-                saturation={1.7}
-                distortionScale={-42}
-                redOffset={0}
-                greenOffset={0}
-                blueOffset={0}
-                className={isListening ? "chat-voice-surface is-listening" : "chat-voice-surface"}
-              >
-                {isListening ? <MicOff className="h-4 w-4" /> : <Mic className="h-4 w-4" />}
-              </GlassSurface>
-            </button>
+            {VOICE_FEATURES_ENABLED && (
+              <>
+                <button
+                  type="button"
+                  onClick={toggleVoice}
+                  disabled={!audioPlaybackSupported}
+                  className="glass-button shrink-0 text-foreground disabled:pointer-events-none disabled:opacity-35"
+                  aria-label={voiceEnabled ? "Turn neural voice off" : "Turn neural voice on"}
+                  title={voiceEnabled ? "Neural voice on" : "Neural voice off"}
+                >
+                  <GlassSurface
+                    width={38}
+                    height={38}
+                    borderRadius={999}
+                    backgroundOpacity={0.08}
+                    saturation={1.6}
+                    distortionScale={-42}
+                    redOffset={0}
+                    greenOffset={0}
+                    blueOffset={0}
+                    className={
+                      isSpeaking
+                        ? "chat-voice-surface is-speaking"
+                        : voiceEnabled
+                          ? "chat-voice-surface is-active"
+                          : "chat-voice-surface"
+                    }
+                  >
+                    {voiceEnabled ? <Volume2 className="h-4 w-4" /> : <VolumeX className="h-4 w-4" />}
+                  </GlassSurface>
+                </button>
+                <button
+                  type="button"
+                  onClick={toggleListening}
+                  disabled={!speechSupported || isLoading}
+                  className="glass-button shrink-0 text-foreground disabled:pointer-events-none disabled:opacity-35"
+                  aria-label={isListening ? "Send spoken message" : "Talk to Ayush AI"}
+                  title={speechSupported ? "Talk" : "Voice input is not supported in this browser"}
+                >
+                  <GlassSurface
+                    width={38}
+                    height={38}
+                    borderRadius={999}
+                    backgroundOpacity={0.08}
+                    saturation={1.7}
+                    distortionScale={-42}
+                    redOffset={0}
+                    greenOffset={0}
+                    blueOffset={0}
+                    className={isListening ? "chat-voice-surface is-listening" : "chat-voice-surface"}
+                  >
+                    {isListening ? <MicOff className="h-4 w-4" /> : <Mic className="h-4 w-4" />}
+                  </GlassSurface>
+                </button>
+              </>
+            )}
             <span className="chat-send-strands shrink-0 rounded-full">
               <button
                 type="submit"
