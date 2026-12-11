@@ -24,22 +24,18 @@ import { findGuidedProof, type GuidedProof } from "@/lib/proof-guide";
 import { RESUME_URL } from "@/lib/resume";
 
 const CHAT_SUGGESTIONS = [
-  { label: "Me", icon: Smile, prompt: "Who are you? I want to know more about you." },
   {
-    label: "Projects",
-    icon: Briefcase,
-    prompt: "What are your projects? What are you working on right now?",
-  },
-  {
-    label: "Skills",
+    label: "What agent evals have you built?",
     icon: Layers,
-    prompt: "What are your skills? Give me a list of your soft and hard skills.",
+    prompt: "What agent evals have you built?",
   },
   {
-    label: "Guide",
+    label: "Show me your best open-source work",
     icon: Compass,
-    prompt: "Guide me through your strongest compiler and systems work.",
+    prompt: "Show me your best open-source work.",
   },
+  { label: "Why should I hire you?", icon: Briefcase, prompt: "Why should I hire you?" },
+  { label: "Are you open to roles?", icon: Smile, prompt: "Are you open to roles?" },
   { label: "Resume", icon: FileText, action: "resume" },
   { label: "Contact", icon: UserSearch, prompt: "How can I contact you?" },
 ] as const;

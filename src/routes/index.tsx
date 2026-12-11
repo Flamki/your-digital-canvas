@@ -109,12 +109,12 @@ export const Route = createFileRoute("/")({
 });
 
 const QUICK_ACTIONS = [
-  { label: "Me", icon: Smile, prompt: "Tell me about yourself." },
-  { label: "Projects", icon: Briefcase, prompt: "Show me your projects." },
-  { label: "Skills", icon: Layers, prompt: "What are your top skills?" },
+  { label: "Agent evals", icon: Layers, prompt: "What agent evals have you built?" },
+  { label: "Open source", icon: Github, prompt: "Show me your best open-source work." },
+  { label: "Why hire me", icon: Briefcase, prompt: "Why should I hire you?" },
   { label: "Portfolio", icon: Orbit, action: "portfolio" },
   { label: "Resume", icon: FileText, action: "resume" },
-  { label: "Contact", icon: UserSearch, prompt: "How can I contact or hire you?" },
+  { label: "Contact", icon: UserSearch, prompt: "Are you open to roles? How can I contact you?" },
 ] as const;
 
 const ROTATING_ROLES = [
